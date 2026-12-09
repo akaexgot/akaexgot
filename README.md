@@ -2,6 +2,8 @@
 
 Desarrollo webs, tiendas online y herramientas internas. En [Reviseo](https://reviseo.es) trabajo con **Astro y TypeScript** en la interfaz y con **Python, FastAPI y PostgreSQL** en backend y automatización.
 
+Actualmente trabajo como **desarrollador de RPA e IA en Gesico Outsourcing Integral**. También soy fundador de Reviseo.
+
 [Reviseo](https://reviseo.es) · [LinkedIn](https://www.linkedin.com/in/joaqu%C3%ADnriveratirado/)
 
 ## Proyectos destacados

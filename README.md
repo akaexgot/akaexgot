@@ -1,4 +1,4 @@
-![Joaquín Rivera · Desarrollo full stack · Cofundador de Reviseo](assets/joaquin-rivera.webp)
+![Joaquín Rivera · Desarrollo full stack · Fundador de Reviseo](assets/joaquin-rivera.webp)
 
 Desarrollo webs, tiendas online y herramientas internas. En [Reviseo](https://reviseo.es) trabajo con **Astro y TypeScript** en la interfaz y con **Python, FastAPI y PostgreSQL** en backend y automatización.
 
